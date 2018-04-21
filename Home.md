@@ -47,8 +47,8 @@ Now create an empty foo.cfg file and place it in the cfg directory. It is empty 
 
 All done! Now you are ready to go!
 
-Sample video using TensorFlow Framework in DetectionSuite<br>
-[Link to Video<br>![Detection Suite tensorflow inferencer](https://img.youtube.com/vi/HmruYxzy3P4/0.jpg)](https://www.youtube.com/watch?v=HmruYxzy3P4)
+Sample video using SSD MobileNet COCO on TensorFlow Framework in DetectionSuite<br>
+[Link to Video<br>![Detection Suite tensorflow inferencer](https://img.youtube.com/vi/AWVdt7djJBg/0.jpg)](https://www.youtube.com/watch?v=AWVdt7djJBg)
 
 ### Creating a Custom ```appConfig.txt```
 It is recommended to create and assign a dedicated directory for storing all datasets, weights and config files, for easier access and a cleaner ```appConfig.txt``` file.
