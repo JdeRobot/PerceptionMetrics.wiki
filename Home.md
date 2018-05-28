@@ -5,6 +5,37 @@ Deep Learning Detection Suite (dl-DetectionSuite) consists of a set of utilities
 ## Sample Generator
 ## Dataset Generator
 ## Detection Evaluation
+## Viewer
+Viewer Tab is used to view various datatsets. It reads the images and the annotation files to label them with their respective class names and displays the same.
+
+Currently, it supports various datasets, like COCO, Imagenet, Pascal VOC, Princeton, Spinello, etc.
+It also supports displaying and labelling depth images by converting them into a human readable depth map.
+
+Below is an example to use Viewer to View COCO Dataset.
+To begin with, one would require COCO Dataset and the same can be downloaded from this link.
+[COCO Dataset Downloads](http://cocodataset.org/#download)
+
+Download both the annotations and Train Val images, and put them in a same folder and then extract.
+
+Now, change your ```appConfig.txt``` to include this folder's path ( containing both Annotations and Images) or it's parent's path in dataset Path.
+More details on creating ```appConfig.txt``` are given [below](#creating-a-custom-appconfigtxt).
+
+Now, you can run DetectionSuite, switch to viewer tab, select the annotation file for COCO, which will be ```instances_trainxxxx.json```.
+Select reader Implementation as COCO and class name as coco.names (can be downloaded from [here](coco.names)).
+
+And just click View!
+
+## Detector
+Detector more or less works like Deployer, the only difference is that it is run on a dataset and creates a detection Dataset, whereas deployer is run on a video or live stream.
+
+The Dataset created by Detector is further used by evaluator to be compared with Ground Truth Boxes and generate Evaluation Metrics.
+
+Just like Deployer, Detector also needs Network Weight Files, Inferencer Implementation, Network Configuration Files and Inferencer Class Names as Input.
+
+FurtherMore, it also requires a Dataset as Input, requiring Annotation Files, Dataset Implementation and Class Names to perform Detections on.
+
+Also, an output Folder is required to store the output Detected Dataset, which can be further used in Evaluator for generating accuracy metrics.
+
 ## Deployer
 Deployer Tab can be used to run inferences on images using various frameworks (TensorFlow and Darknet are currently supported). Below are instructions for both the frameworks:
 
