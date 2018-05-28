@@ -25,6 +25,10 @@ Select reader Implementation as COCO and class name as coco.names (can be downlo
 
 And just click View!
 
+Sample Video Demonstrating the same:
+[Link to Video<br>![Detection Suite tensorflow inferencer](https://img.youtube.com/vi/VMd6ve8brTE/0.jpg)](https://www.youtube.com/watch?v=VMd6ve8brTE)
+
+
 ## Detector
 Detector more or less works like Deployer, the only difference is that it is run on a dataset and creates a detection Dataset, whereas deployer is run on a video or live stream.
 
