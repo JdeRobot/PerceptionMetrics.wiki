@@ -8,6 +8,13 @@ All you need is config file containing details about the dataset(s) and network(
 
 The results are then written in CSV files in the output directory specified.
 
+To run this tool simply build this repository and navigate to ```build/Tools/AutomaticEvaluator```
+and run ```./automaticEvaluator -c config.txt```
+
+Here ```config.txt``` is your required config file and some sample examples to create the same is detailed below.
+
+### Creating Config File
+
 Given below is a sample config file to run Automatic evaluator on COCO dataset for 2 inferencers.
 
 ```
@@ -48,6 +55,8 @@ If any of the property is same, then you can skip writing it multiple times.
 
 So, the above config file can substantially reduced to a minimal version as mentioned below.
 
+#### Minimised Config File
+
 ```
 --inputPath
 /opt/datasets/coco/annotations/instances_train2014.json
@@ -80,6 +89,8 @@ tensorflow
 To be more precise, the program loops over all the config parameters just like for weights and if nothing is left to loop, then it uses the last value for inferencing with the inferencer weights.
 So, in the above case after looping once, loop will end for ```inferencerImplementation```, but ```--inferencerWeights``` are still left, so the last value of ```--inferencerImplementation``` i.e ```tensorflow``` will be used with the ```--inferencerWeights```.
 Similar concept can be used to minimise config file for datasets part.
+
+#### Using Multiple Frameworks
 
 Below is a sample file for inferencing using Multiple Frameworks:
 
