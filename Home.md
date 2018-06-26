@@ -7,12 +7,12 @@ Deep Learning Detection Suite (dl-DetectionSuite) consists of a set of utilities
 
 DeepLearningSuite is a tool designed to experiment upon Datasets and Networks using various FrameWorks. Currently it has following Utilities:
 
-* [Auto Evaluator](Automatic-Evaluation.md)
-* [Viewer](Viewer.md)
-* [Converter](Converter.md)
-* [Detector](Detector.md)
-* [Evaluator](Evaluator.md)
-* [Deployer](Deployer.md)
+* [Auto Evaluator](Automatic-Evaluation)
+* [Viewer](Viewer)
+* [Converter](Converter)
+* [Detector](Detector)
+* [Evaluator](Evaluator)
+* [Deployer](Deployer)
 
 Every Tool in DeepLearningSuite requires a config file to run, and currently YAML file format is supported. See Below on how to create a custom Config File.
 Each tool may have different requirements for keys in Config File, and they can be known by passing the ```--help``` flag.
