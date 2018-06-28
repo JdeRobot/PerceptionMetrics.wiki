@@ -79,34 +79,26 @@ Similar concept can be used to minimise config file for datasets part.
 Below is a sample file for inferencing using Multiple Frameworks:
 
 ```
---inputPath
-/opt/datasets/coco/annotations/instances_train2014.json
+inputPath:  /opt/datasets/coco/annotations/instances_train2014.json
 
---readerImplementation
-COCO
+readerImplementation:  COCO
 
---readerNames
-/opt/datasets/names/coco.names
+readerNames:  /opt/datasets/names/coco.names
 
---inferencerWeights
-/opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb
-/opt/datasets/weights/VGG_VOC0712_SSD_512x512_iter_120000.h5
-/opt/datasets/weights/VGG_VOC0712_SSD_512x512_iter_240000.h5
+inferencerWeights:  [  /opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb,
+                       /opt/datasets/weights/VGG_VOC0712_SSD_512x512_iter_120000.h5,
+                       /opt/datasets/weights/VGG_VOC0712_SSD_512x512_iter_240000.h5  ]
 
---inferencerConfig
-/opt/datasets/cfg/foo.cfg
-/opt/datasets/cfg/kerasInferencer.cfg
+inferencerConfig:  [ /opt/datasets/cfg/foo.cfg,
+                     /opt/datasets/cfg/kerasInferencer.cfg  ]
 
---inferencerImplementation
-tensorflow
-keras
+inferencerImplementation: [ tensorflow,
+                            keras      ]
 
---inferencerNames
-/opt/datasets/names/coco.names
-/opt/datastes/names/voc.names
+inferencerNames:  [ /opt/datasets/names/coco.names,
+                    /opt/datastes/names/voc.names  ]
 
---outputCSVPath
-/opt/datasets/output
+outputCSVPath:  /opt/datasets/output
 
 ```
 
