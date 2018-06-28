@@ -54,3 +54,5 @@ The framework using which the Deep Learning Network was trained and we currently
   
 **Note:** For Caffe, you might need to add some additional parameters specific to your model. Some samples are available at our [Model Zoo](Model-Zoo).
    
+After configuring all these parameters, you are good to go :relieved:.
+Also, all these parameters at one might seem scary and tedious to configure, but once you launch the GUI it will seem quite easy and almost all of them are self-explanatory :simple_smile:.
