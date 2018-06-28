@@ -60,6 +60,22 @@ To use Darknet as your framework it is necessary to Install it from JdeRobot's D
 
 
 ## TensorFlow
+First of all you need tensorflow installed in your system, and you can get it installed by running the following commands.
+
+* ### Installation (Skip if Tensorflow is already installed)
+
+  ```
+  pip install numpy==1.14.2 six==1.11.0 protobuf==3.5.2.post1
+  ```
+  For GPU use:
+  ```
+  pip install tensorflow_gpu
+  ```
+  For CPU only use:
+  ```
+  pip install tensorflow
+  ```
+
 For using TensorFlow as your framework, you would need a TensorFlow Trained Network. Some sample Networks/models are available at [TensorFlow model zoo](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md).
 
 Download one of them and untar it and place it into the weights directory.
@@ -78,5 +94,17 @@ Sample video using SSD MobileNet COCO on TensorFlow Framework in DetectionSuite<
 [Link to Video<br>![Detection Suite tensorflow inferencer](https://img.youtube.com/vi/AWVdt7djJBg/0.jpg)](https://www.youtube.com/watch?v=AWVdt7djJBg)
 
 ## Keras
+
+* ### Installation (Skip if Keras is already installed)
+
+```
+pip install numpy==1.14.2 six==1.11.0 protobuf==3.5.2.post1 h5py==2.7.1
+pip install Keras
+```
+
+For using Keras you must first have a Keras Trained Model Weights which are typically stored in an HDF5 file.
+**No, configuration** file is needed since new versions of Keras now contain architecture, weights and optimizer state all in a single HDF5 file. [See docs for the same](https://keras.io/getting-started/faq/#how-can-i-save-a-keras-model).
+  
+Some sample pre-trained models are available at our [Model Zoo](Model-Zoo), on different archirectures and Datasets.
 
 ## Caffe
