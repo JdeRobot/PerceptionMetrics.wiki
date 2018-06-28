@@ -52,15 +52,15 @@ To use Darknet as your framework it is necessary to Install it from JdeRobot's D
    ``` make -j4 ``` <br>
    ``` sudo make -j4 install ```
 
-   **Note:-** After installing Darknet using above methods, you have to pass Darknet Installation Directory as 
-   an option in DetectionSuite's CMake like `cmake -D DARKNET_PATH=<DARKNET_DIR> ..`. Now, this `<DARKNET_DIR>` 
+   **Note:-** After installing Darknet using above methods, you have to pass Darknet Installation Directory as an option
+ in DetectionSuite's CMake like `cmake -D DARKNET_PATH=<DARKNET_DIR> ..`. Now, this `<DARKNET_DIR>` 
    is same as `<DARKNET_DIR>` passed above.
    Cmake will throw a Warning if it couldn't find Darknet Libraries, just look for that and you are all done :zap: :boom: .
 
 
 
 ## TensorFlow
-First of all you need tensorflow installed in your system, and you can get it installed by running the following commands.
+First of all, you need tensorflow installed in your system, and you can get it installed by running the following commands.
 
 * ### Installation (Skip if Tensorflow is already installed)
 
@@ -108,3 +108,18 @@ For using Keras you must first have a Keras Trained Model Weights which are typi
 Some sample pre-trained models are available at our [Model Zoo](Model-Zoo), on different archirectures and Datasets.
 
 ## Caffe
+
+For using Caffe, you will require OpenCV 3.4 or greater with it's dnn module built. Following are the steps to install OpenCV 3.4 from source, though we will be shipping compiled binary packages of the same in the future, so as to speed up installation.
+
+* ### Installation
+    ```
+    git clone https://github.com/opencv/opencv.git
+    git checkout 3.4
+    cmake -D WITH_QT=ON -D WITH_GTK=OFF ..
+    make -j4
+    sudo make install
+    ```
+    
+Then, just build again, and just look out for a warning stating ```OpenCV 3.4 not Found, Caffe Support will be disabled```. If that warning persists than OpenCV 3.4 or higher hasn't been installed correctly, any you may want to look into that, else you are Good to Go.
+
+To Use Caffe you would require some pre-trained Models on Caffe, some are available at our own [Model Zoo](Model-Zoo). But wait, you will also need to add custom parameters for Caffe, and our model zoo contains those parameters for each of the Inferencer, just directly use that. All DONE !!!
