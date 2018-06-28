@@ -1,5 +1,5 @@
 ## Darknet
-As an example you can use Pascal VOC dataset on darknet format using the following instructions to convert to the desired format:
+<!-- As an example you can use Pascal VOC dataset on darknet format using the following instructions to convert to the desired format:
 ```bash
 wget https://pjreddie.com/media/files/VOCtrainval_11-May-2012.tar
 wget https://pjreddie.com/media/files/VOCtrainval_06-Nov-2007.tar
@@ -21,6 +21,43 @@ Once you have your custom appConfig.txt( see [creating-a-custom-appconfigtxt]( #
 [1] https://pjreddie.com/media/files/yolo-voc.weights <br>
 [2] https://github.com/pjreddie/darknet/blob/master/cfg/yolo-voc.cfg <br>
 [3] https://github.com/pjreddie/darknet/blob/master/data/voc.names <br>
+
+-->
+To use Darknet as your framework it is necessary to Install it from JdeRobot's Darknet Fork.
+
+* ### Installation
+
+  Darknet supports both GPU and CPU builds, and GPU build is enabled by default.
+  If your Computer doesn't have a NVIDIA Graphics card, then it is necessary to turn off GPU build in cmake by 
+  passing ```-DUSE_GPU=OFF``` as an option in cmake.
+
+   ```
+       git clone https://github.com/JdeRobot/darknet
+       cd darknet
+       mkdir build && cd build
+
+   ```
+
+   For **GPU** users:<br>
+   ```
+   cmake -DCMAKE_INSTALL_PREFIX=<DARKNET_DIR> ..
+   ```
+   For **Non-GPU** users (CPU build):
+
+   ```
+   cmake -DCMAKE_INSTALL_PREFIX=<DARKNET_DIR> -DUSE_GPU=OFF ..
+   ```
+   Change ```<DARKNET_DIR>``` to your custom installation path.
+
+   ``` make -j4 ``` <br>
+   ``` sudo make -j4 install ```
+
+   **Note:-** After installing Darknet using above methods, you have to pass Darknet Installation Directory as 
+   an option in DetectionSuite's CMake like `cmake -D DARKNET_PATH=<DARKNET_DIR> ..`. Now, this `<DARKNET_DIR>` 
+   is same as `<DARKNET_DIR>` passed above.
+   Cmake will throw a Warning if it couldn't find Darknet Libraries, just look for that and you are all done :zap: :boom: .
+
+
 
 ## TensorFlow
 For using TensorFlow as your framework, you would need a TensorFlow Trained Network. Some sample Networks/models are available at [TensorFlow model zoo](https://github.com/tensorflow/models/blob/master/research/object_detection/g3doc/detection_model_zoo.md).
