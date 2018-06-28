@@ -9,42 +9,34 @@ All you need is config file containing details about the dataset(s) and network(
 The results are then written in CSV files in the output directory specified.
 
 To run this tool simply build this repository and navigate to ```build/Tools/AutomaticEvaluator```
-and run ```./automaticEvaluator -c config.txt```
+and run ```./automaticEvaluator -c config.yml```
 
-Here ```config.txt``` is your required config file and some sample examples to create the same is detailed below.
+Here ```config.yml``` is your required config file and some sample examples to create the same is detailed below.
 
 ### Creating Config File
 
 Given below is a sample config file to run Automatic evaluator on COCO dataset for 2 inferencers.
 
 ```
---inputPath
-/opt/datasets/coco/annotations/instances_train2014.json
+inputPath:  /opt/datasets/coco/annotations/instances_train2014.json
 
---readerImplementation
-COCO
+readerImplementation:  COCO
 
---readerNames
-/opt/datasets/names/coco.names
+readerNames:  /opt/datasets/names/coco.names
 
---inferencerWeights
-/opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb
-/opt/datasets/weights/ssd_inception_v2_coco_2017_11_17/frozen_inference_graph.pb
+inferencerWeights: [ /opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb,
+                     /opt/datasets/weights/ssd_inception_v2_coco_2017_11_17/frozen_inference_graph.pb ]
 
---inferencerConfig
-/opt/datasets/cfg/foo.cfg
-/opt/datasets/cfg/foo.cfg
+inferencerConfig:  [ /opt/datasets/cfg/foo.cfg,
+                     /opt/datasets/cfg/foo.cfg ]
 
---inferencerImplementation
-tensorflow
-tensorflow
+inferencerImplementation: [ tensorflow, 
+                            tensorflow ]
 
---inferencerNames
-/opt/datasets/names/coco.names
-/opt/datasets/names/coco.names
+inferencerNames: [ /opt/datasets/names/coco.names,
+                   /opt/datasets/names/coco.names ]
 
---outputCSVPath
-/opt/datasets/output
+outputCSVPath: /opt/datasets/output
 
 ```
 
@@ -58,31 +50,23 @@ So, the above config file can substantially reduced to a minimal version as ment
 #### Minimised Config File
 
 ```
---inputPath
-/opt/datasets/coco/annotations/instances_train2014.json
+inputPath: /opt/datasets/coco/annotations/instances_train2014.json
 
---readerImplementation
-COCO
+readerImplementation: COCO
 
---readerNames
-/opt/datasets/names/coco.names
+readerNames: /opt/datasets/names/coco.names
 
---inferencerWeights
-/opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb
-/opt/datasets/weights/ssd_inception_v2_coco_2017_11_17/frozen_inference_graph.pb
+inferencerWeights: [ /opt/datasets/weights/ssd_mobilenet_v2_coco_2018_03_29/frozen_inference_graph.pb, 
+                     /opt/datasets/weights/ssd_inception_v2_coco_2017_11_17/frozen_inference_graph.pb ]
 
---inferencerConfig
-/opt/datasets/cfg/foo.cfg
+inferencerConfig:  /opt/datasets/cfg/foo.cfg
 
---inferencerImplementation
-tensorflow
+inferencerImplementation:  tensorflow
 
---inferencerNames
-/opt/datasets/names/coco.names
+inferencerNames:  /opt/datasets/names/coco.names
 
 
---outputCSVPath
-/opt/datasets/output
+outputCSVPath:  /opt/datasets/output
 
 ```
 
