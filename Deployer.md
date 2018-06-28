@@ -1,5 +1,9 @@
 Deployer Tab can be used to run inferences on images using various frameworks (TensorFlow, Darknet, Keras and Caffe are currently supported). Below are instructions for using Deployer:
 
+***Note:*** To access Deployer Tool, one would need to run Dataset Evaluation App, which is a Graphical User InterFace for Evaluating Deep Learning Models.
+To Run it navigate to the ``` DatasetEvaluationApp/build```. 
+And simply type ```./DatasetEvaluationApp -c /path/to/config.yml ```
+
 ## Input Images
 In Order to run inferences, one needs input images and they can be captured from multiple resources mentioned below:
 * Video
@@ -8,11 +12,6 @@ In Order to run inferences, one needs input images and they can be captured from
     * ROS
     * ICE
 * JdeRobot Recorder Logs
-
-**Note**: To access Deployer Tool, one would need to run Dataset Evaluation App, which is Graphical User InterFace for Evaluation Deep Learning Models.
-To Run it navigate to the ``` DatasetEvaluationApp/build```. 
-And simply type ```./DatasetEvaluationApp -c /path/to/config.yml ```
-
 
 
 ### Video
@@ -35,3 +34,21 @@ After selecting stream from the Deployer Input Imp list you can choose between t
       Similarly, for ICE just select IT and enter the corresponding params or a yaml file as you please.
 
 **Note:** If you find any one of the above disabled then, it isn't probably installed or you DetectionSuite didn't find it.
+
+## Network
+As any other tool, you would need a Network to infer, on any one of the supported Frameworks. Just fill up the following Parameters, so as to let DetectionSuite know more about the Inferencer.
+
+1. Net Weights:
+    Select the Network's Weights file and this would be ```.pb (frozen inference graph)``` for TensorFlow, ```.h5``` for Keras, ```.caffemodel``` for Caffe and ```.weights``` for Darknet.
+
+2. Net Configuration File:
+    Configuration files aren't necessary for TensorFlow and Keras (any empty file would suffice), but for Darknet this would be ```.cfg``` and for Caffe a ```.prototxt``` file.
+
+3. Inferencer Names (or Network Class Names):
+    These are the class names on which the Deep Learning Network was trained on. So, a file containing a list of class names in the correct Order.
+See [Datasets]() for some samle class names file.
+
+4. Inferencer Implementation (Framework being Used):
+    The framework using which the Deep Learning Network was trained and we currently support Darknet, TensorFlow, Keras and Caffe.
+_Note:_ For Caffe, you might need to add some additional parameters specific to your model. Some samples are available at our [Model Zoo](Model-Zoo).
+   
