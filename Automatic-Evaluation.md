@@ -8,8 +8,8 @@ All you need is config file containing details about the dataset(s) and network(
 
 The results are then written in CSV files in the output directory specified.
 
-To run this tool simply build this repository and navigate to ```build/Tools/AutomaticEvaluator```
-and run ```./automaticEvaluator -c config.yml```
+To run this tool simply build this repository and navigate to ```build/Tools/AutoEvaluator```
+and run ```./autoEvaluator -c config.yml```
 
 Here ```config.yml``` is your required config file and some sample examples to create the same is detailed below.
 
