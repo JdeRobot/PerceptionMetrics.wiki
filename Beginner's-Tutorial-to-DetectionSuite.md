@@ -1,6 +1,3 @@
-# Testing DetectionSuite
-Will be updated soon
-
 # Testing detectionsuite
 As an example you can use Pascal VOC dataset on darknet format using the following instructions to convert to the desired format:
 ```bash
@@ -16,7 +13,7 @@ python voc_label.py
 cat 2007_train.txt 2007_val.txt 2012_*.txt > train.txt
 ```
 
-In order to use darknet to detect objectd over the images you have to download the network configuration and the network weights [5] and [6]. Then set the corresponding paths into DeepLearningSuite/appConfig.txt. You have also to create a file with the corresponding name for each class detection for darknet, you can download the file directly from [7]
+In order to use darknet to detect objects over the images you have to download the network configuration and the network weights [5] and [6]. Then set the corresponding paths into DeepLearningSuite/appConfig.txt. You have also to create a file with the corresponding name for each class detection for darknet, you can download the file directly from [7]
 
 Once you have your custom appConfig.txt you can run the DatasetEvaluationApp.
 
