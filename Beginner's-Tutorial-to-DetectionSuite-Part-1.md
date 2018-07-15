@@ -1,4 +1,12 @@
 # Beginner's Tutorial Part 1
+Sample Video depicting results of this tutorial:  
+<p align="center">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY" target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
+alt="IMAGE ALT TEXT HERE" width="480" height="360" /></a>
+</p>
+
+
+
 DetectionSuite Supports lot's of functionalities for both Datasets and Inferencers, some of them are Viewing different datasets(Viewer), Converting Datasets from one to another(Converter), Generating Detection Datasets(Detector), Evaluating Datasets using Inferencers (Evaluator, Auto Evaluator ) and finally Deploying Datasets.
 
 DetectionSuite has both GUI Application and Command Line Tools to execute its functionalities.
@@ -74,9 +82,3 @@ Configuring Parameters:
 * Save Inferenced Samples (optional): If you require to save inferenced images with bounding box detections or masks, classIds and Confidence Scores, then check it and select the output folder.
 
 * Inferencer Params (For Caffe Only): Parameters specific to inferencer. Some sample parameters for the same are listed on our [Model Zoo](Model-Zoo).
-
-
-Sample Video Depicting the same:  
-<div style="text-align:center">
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY" target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
-alt="IMAGE ALT TEXT HERE" width="480" height="360" /></a></div>
