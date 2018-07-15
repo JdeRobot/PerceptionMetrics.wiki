@@ -12,7 +12,7 @@ Once you've build DeepLearningSuite ( for building, [refer here](https://github.
 
 Just create some directories using the following commands:
 ```
-sudo mkdir /opt/datasets             # Root directory containing all datsets and inferencers
+sudo mkdir /opt/datasets            # Root directory containing all datsets and inferencers
 sudo mkdir /opt/datasets/weights    # Directory containing Inferencer weights
 sudo mkdir /opt/datsets/cfg         # Directory containing Config files for different inferencers
 sudo mkdir /opt/datsets/names       # Contains txt files listing classnames for various datasets
@@ -80,4 +80,4 @@ Sample Video Depicting the same:
 <div style="text-align:center">
 <a  style="text-align:center" href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY
 " target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
-alt="IMAGE ALT TEXT HERE" /></a></div>
+alt="IMAGE ALT TEXT HERE" width="480" height="360" /></a></div>
