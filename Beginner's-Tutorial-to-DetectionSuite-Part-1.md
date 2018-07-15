@@ -78,6 +78,5 @@ Configuring Parameters:
 
 Sample Video Depicting the same:  
 <div style="text-align:center">
-<a  style="text-align:center" href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY
-" target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY" target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
 alt="IMAGE ALT TEXT HERE" width="480" height="360" /></a></div>
