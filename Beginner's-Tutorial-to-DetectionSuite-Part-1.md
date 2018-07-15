@@ -1,11 +1,11 @@
 # Beginner's Tutorial Part 1
-DetectionSuite Supports lot's of functionalities for both Datasets and Inferencers, some of them are Viewing different datsets(Viewer), Converting Datasets form one to another(Converter), Generating Detection Datasets(Detector), Evaluting Datsets using Inferencers (Evaluator, Auto Evaluator ) and finaly Deploying Datasets.
+DetectionSuite Supports lot's of functionalities for both Datasets and Inferencers, some of them are Viewing different datasets(Viewer), Converting Datasets from one to another(Converter), Generating Detection Datasets(Detector), Evaluating Datasets using Inferencers (Evaluator, Auto Evaluator ) and finally Deploying Datasets.
 
-DetectionSuite has both GUI Application and Command Line Tools to execute it's functionalities.
+DetectionSuite has both GUI Application and Command Line Tools to execute its functionalities.
 
 But as a beginner on should always start with GUI app, namely ```DatasetEvaluationApp```. We will start with ```Deployer Tab``` in the same app.
 
-Once you've build DeepLearningSuite ( for building, [refer here](https://github.com/JdeRobot/dl-DetectionSuite#how-to-compile-dl_detectionsuite) ), navaigate to DatasetEvaluationApp directory in build directory. There you will find an executable, to run that you need the following.
+Once you've build DeepLearningSuite ( for building, [refer here](https://github.com/JdeRobot/dl-DetectionSuite#how-to-compile-dl_detectionsuite) ), navigate to DatasetEvaluationApp directory in the build directory. There you will find an executable, to run that you need the following.
 
 * Config file
 * Inferencer
@@ -19,7 +19,7 @@ sudo mkdir /opt/datsets/names       # Contains txt files listing classnames for 
 sudo mkdir /opt/datsets/output      # Evaluations output
 ```
 
-For this tutorial we will be needing Inferencer weights, config files and Class names files only, and can be downloaded from here.
+For this tutorial we will be needing Inferencer weights, config files and Class names file only, and can be downloaded from here.
 
 * Inferencer Weights and Config Files: [Our Model Zoo](Model-Zoo). You can choose any model for various FrameWorks trained on different datasets.
 **Note:** TensorFlow and Keras doesn't require any config files, just create a `foo.cfg` file in the ```cfg``` folder.
@@ -73,7 +73,7 @@ Configuring Parameters:
 
 * Save Inferenced Samples (optional): If you require to save inferenced images with bounding box detections or masks, classIds and Confidence Scores, then check it and select the output folder.
 
-* Inferencer Params (For Caffe Only): Parameters specific to inferencer. Some sample parameter for the same are listed on our [Model Zoo](Model-Zoo).
+* Inferencer Params (For Caffe Only): Parameters specific to inferencer. Some sample parameters for the same are listed on our [Model Zoo](Model-Zoo).
 
 
 Sample Video Depicting the same:  
