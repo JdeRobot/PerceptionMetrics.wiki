@@ -58,7 +58,7 @@ Now, we are good to go :zap: :boom: !!
 Just type ``` ./DatasetEvaluationApp -c appConfig.yml ```
 
 And you will see a GUI pop like this:  
-![DetectionSuite StartUp](DetectionSuite_Sta.png "DetectionSuite StartUp")
+![DetectionSuite StartUp](DetectionSuite_StartUp.png "DetectionSuite StartUp")
 
 Configuring Parameters:
 * Deployer Implementation: Method to fetch input images, can be `Camera`, `Video` or `Streams`. For video, select a video file. For streams, select between ROS or ICE, and enter the config parameters manually or select a config YAML file.
