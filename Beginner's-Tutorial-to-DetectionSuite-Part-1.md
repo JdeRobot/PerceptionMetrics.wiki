@@ -2,7 +2,7 @@
 Sample Video depicting results of this tutorial:  
 <p align="center">
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=xX2c_Trp9qY" target="_blank"><img src="http://img.youtube.com/vi/xX2c_Trp9qY/0.jpg"
-alt="IMAGE ALT TEXT HERE" width="480" height="360" /></a>
+alt="IMAGE ALT TEXT HERE" width="480" height="360" border="8" style="border-color: orange" /></a>
 </p>
 
 
