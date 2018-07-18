@@ -27,6 +27,10 @@ sudo mkdir /opt/datsets/cfg         # Directory containing Config files for diff
 sudo mkdir /opt/datsets/names       # Contains txt files listing classnames for various datasets
 sudo mkdir /opt/datsets/output      # Evaluations output
 ```
+Also, give this directory read and write permissions, so that files can be read from and written to this directory.
+```
+sudo chmod -R 666 /opt/datasets
+```
 
 For this tutorial we will be needing Inferencer weights, config files and Class names file only, and can be downloaded from here.
 
