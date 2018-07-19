@@ -74,7 +74,7 @@ And you will see a GUI pop like this:
 ![DetectionSuite StartUp](DetectionSuiteStartUp.png "DetectionSuite StartUp")
 
 Configuring Parameters:
-* Deployer Implementation: Method to fetch input images, can be `Camera`, `Video` or `Streams`. For video, select a video file. For streams, select between ROS or ICE, and enter the config parameters manually or select a config YAML file.
+* **Deployer Implementation:** Method to fetch input images, can be `Camera`, `Video` or `Streams`. For video, select a video file. For streams, select between ROS or ICE, and enter the config parameters manually or select a config YAML file.
 
 * **Net Weights:** Select weights, for the inferencer to be used.
 
