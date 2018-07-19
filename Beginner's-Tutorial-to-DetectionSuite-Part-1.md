@@ -76,14 +76,14 @@ And you will see a GUI pop like this:
 Configuring Parameters:
 * Deployer Implementation: Method to fetch input images, can be `Camera`, `Video` or `Streams`. For video, select a video file. For streams, select between ROS or ICE, and enter the config parameters manually or select a config YAML file.
 
-* Net Weights: Select weights, for the inferencer to be used.
+* **Net Weights:** Select weights, for the inferencer to be used.
 
-* Net Config: Select Config file for the corresponding inferencer.
+* **Net Config:** Select Config file for the corresponding inferencer.
 
-* Inferencer Implementation: Can be tensorflow, keras, Caffe or Darknet.
+* **Inferencer Implementation:** Can be tensorflow, keras, Caffe or Darknet.
 
-* Inferencer Names: Dataset ClassNames using which the inferencer was trained.
+* **Inferencer Names:** Dataset ClassNames using which the inferencer was trained.
 
-* Save Inferenced Samples (optional): If you require to save inferenced images with bounding box detections or masks, classIds and Confidence Scores, then check it and select the output folder.
+* **Save Inferenced Samples (optional):** If you require to save inferenced images with bounding box detections or masks, classIds and Confidence Scores, then check it and select the output folder.
 
-* Inferencer Params (For Caffe Only): Parameters specific to inferencer. Some sample parameters for the same are listed on our [Model Zoo](Model-Zoo).
+* **Inferencer Params (For Caffe Only):** Parameters specific to inferencer. Some sample parameters for the same are listed on our [Model Zoo](Model-Zoo).
