@@ -14,3 +14,5 @@ This functionality can also be used for **filtering** classes out of a dataset i
 
 If `Map to writer classnames file` option is unchecked, then a new classnames file will be generated containing all classes in the input dataset.
 No classes are discarded in this case. 
+
+Finally, after successful conversion, Viewer tab is used to see the converted dataset.
