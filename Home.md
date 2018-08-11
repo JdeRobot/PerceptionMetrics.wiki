@@ -51,13 +51,3 @@ inferencesPath: /opt/datasets
 ```
 
 Place your weights in weights directory, config files in cfg directory, classname files in names. And you are ready to go.
-
-
-## Sample Generator
-## Dataset Generator
-
-
-
-# Requirements
-
-# Installation process
