@@ -21,11 +21,11 @@ Once you've build DeepLearningSuite ( for building, [refer here](https://github.
 
 Just create some directories using the following commands:
 ```
-sudo mkdir /opt/datasets            # Root directory containing all datsets and inferencers
+sudo mkdir /opt/datasets            # Root directory containing all datasets and inferencers
 sudo mkdir /opt/datasets/weights    # Directory containing Inferencer weights
-sudo mkdir /opt/datsets/cfg         # Directory containing Config files for different inferencers
-sudo mkdir /opt/datsets/names       # Contains txt files listing classnames for various datasets
-sudo mkdir /opt/datsets/output      # Evaluations output
+sudo mkdir /opt/datasets/cfg         # Directory containing Config files for different inferencers
+sudo mkdir /opt/datasets/names       # Contains txt files listing classnames for various datasets
+sudo mkdir /opt/datasets/output      # Evaluations output
 ```
 Also, give this directory read and write permissions, so that files can be read from and written to this directory.
 ```
